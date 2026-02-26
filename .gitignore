@@ -1,0 +1,8 @@
+.metadata
+.DS_Store
+
+# Eclipse / java
+bin/
+.classpath
+.project
+.settings/
